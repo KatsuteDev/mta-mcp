@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official MTA Developer Resources Group
+    url: https://groups.google.com/g/mtadeveloperresources
+    about: We do not maintain the MTA data feeds, issues regarding the feeds themselves should be posted in their official group
